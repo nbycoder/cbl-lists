@@ -4,6 +4,7 @@
 <NumIssues>201</NumIssues>
 <Books>
 <Book Series="Legion of Super-Heroes" Number="0" Volume="1989" Year="1994">
+<Database Name="cv" Series="18058" Issue="105764" />
 <Book Series="Legionnaires" Number="0" Volume="1993" Year="1994">
 <Book Series="Legion of Super-Heroes" Number="62" Volume="1989" Year="1994">
 <Book Series="Legionnaires" Number="19" Volume="1993" Year="1994">
